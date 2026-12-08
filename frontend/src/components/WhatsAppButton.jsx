@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "254707729762";
+const WHATSAPP_NUMBER = "254737421301";
 const MESSAGE = "Hello Nyota Funds, Nitaaply aje ili niweze kupata Nyota funds?, Nisaidie";
 
 export default function WhatsAppButton() {
