@@ -10,7 +10,7 @@ export default function Landing() {
 
       {/* HERO */}
       <section style={{position:'relative',minHeight:'100vh',display:'flex',alignItems:'center',overflow:'hidden'}}>
-        <div style={{position:'absolute',inset:0,backgroundImage:'url(https://i.postimg.cc/J4nN7d4V/1796722000082.jpg)',backgroundSize:'cover',backgroundPosition:'center top',zIndex:0}}/>
+        <div style={{position:'absolute',inset:0,backgroundImage:'url(/hero.jpg)',backgroundSize:'cover',backgroundPosition:'center top',zIndex:0}}/>
         <div style={{position:'absolute',inset:0,background:'linear-gradient(120deg,rgba(6,15,6,0.92) 45%,rgba(6,15,6,0.55) 100%)',zIndex:1}}/>
         <div style={{position:'absolute',top:0,left:0,right:0,height:'5px',background:'linear-gradient(90deg,#006600,#fff,#be0000)',zIndex:2}}/>
         <div style={{position:'relative',zIndex:2,maxWidth:'700px',padding:'120px 24px 80px'}}>
