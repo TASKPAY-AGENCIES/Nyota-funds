@@ -1,5 +1,5 @@
 const WHATSAPP_NUMBER = "254737421301";
-const MESSAGE = "Hello Nyota Funds, Nitaaply aje ili niweze kupata Nyota funds?, Nisaidie";
+const MESSAGE = "Hello, NYOTA FUNDS Support. I need help.";
 
 export default function WhatsAppButton() {
   const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(MESSAGE)}`;
