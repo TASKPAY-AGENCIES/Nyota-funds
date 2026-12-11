@@ -14,6 +14,7 @@ export default function Landing() {
         <div style={{position:'absolute',inset:0,background:'linear-gradient(120deg,rgba(6,15,6,0.92) 45%,rgba(6,15,6,0.55) 100%)',zIndex:1}}/>
         <div style={{position:'absolute',top:0,left:0,right:0,height:'5px',background:'linear-gradient(90deg,#006600,#fff,#be0000)',zIndex:2}}/>
         <div style={{position:'relative',zIndex:2,maxWidth:'700px',padding:'120px 24px 80px'}}>
+          <img src="/ad.jpg" alt="Nyota Funds advertisement" style={{width:'100%',maxWidth:'520px',height:'auto',display:'block',borderRadius:'12px',marginBottom:'24px'}}/>
           <div style={{display:'inline-block',background:'#be0000',color:'#fff',fontSize:'11px',fontWeight:700,letterSpacing:'2px',padding:'6px 14px',marginBottom:'24px',textTransform:'uppercase'}}>Official Grant Programme · Kenya 2026</div>
           <h1 style={{fontSize:'clamp(48px,8vw,88px)',fontWeight:900,lineHeight:1,marginBottom:'16px',letterSpacing:'-2px'}}>
             NYOTA<br/>
